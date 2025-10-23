@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<continentes>
+   <continente>
+      <nome>Europa</nome>
+      <numeroDePaises>4</numeroDePaises>
+      <populacaoTotal>157865635</populacaoTotal>
+   </continente>
+</continentes>

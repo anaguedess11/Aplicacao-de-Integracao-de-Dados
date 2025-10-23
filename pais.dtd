@@ -1,0 +1,31 @@
+<!ELEMENT paises (pais+)>
+
+<!ELEMENT pais (capital, continente, linguas, area, populacao, link, densidade, presidente, religioes, cidadesimportantes, paisesfronteira, casoscovid)>
+<!ATTLIST pais nome CDATA #REQUIRED>
+
+<!ELEMENT capital (#PCDATA)>
+<!ELEMENT continente (#PCDATA)>
+
+<!ELEMENT linguas (lingua+)>
+<!ELEMENT lingua (#PCDATA)>
+
+<!ELEMENT area (#PCDATA)>
+<!ELEMENT populacao (#PCDATA)>
+<!ELEMENT link (#PCDATA)>
+<!ELEMENT densidade (#PCDATA)>
+<!ELEMENT presidente (#PCDATA)>
+
+<!ELEMENT religioes (religiao+)>
+<!ELEMENT religiao (#PCDATA)>
+
+<!ELEMENT cidadesimportantes (cidade+)>
+<!ELEMENT cidade (#PCDATA)>
+
+<!ELEMENT paisesfronteira (paisv*)>
+<!ELEMENT paisv (#PCDATA)>
+
+<!ELEMENT casoscovid (#PCDATA)>
+
+
+<!ATTLIST paises xmlns:xsi CDATA #IMPLIED> 
+<!ATTLIST paises xsi:noNamespaceSchemaLocation CDATA #IMPLIED>

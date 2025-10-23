@@ -1,0 +1,7 @@
+Áreas e Densidades dos Países
+
+Portugal - Área: 92311 km², Densidade: 111.7 hab/km²
+Alemanha - Área: 357036 km², Densidade: 231.1 hab/km²
+Holanda - Área: 41527 km², Densidade: 409.8 hab/km²
+Espanha - Área: 505785 km², Densidade: 92.05 hab/km²
+Japão - Área: 377905 km², Densidade: 335.9 hab/km²

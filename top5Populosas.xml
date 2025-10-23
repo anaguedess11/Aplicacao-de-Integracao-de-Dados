@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<topPaises>
+   <pais>
+      <nome>Japão</nome>
+      <populacao>125562500</populacao>
+   </pais>
+   <pais>
+      <nome>Alemanha</nome>
+      <populacao>83026355</populacao>
+   </pais>
+   <pais>
+      <nome>Espanha</nome>
+      <populacao>46949897</populacao>
+   </pais>
+   <pais>
+      <nome>Holanda</nome>
+      <populacao>17574350</populacao>
+   </pais>
+   <pais>
+      <nome>Portugal</nome>
+      <populacao>10315033</populacao>
+   </pais>
+</topPaises>

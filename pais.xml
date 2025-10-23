@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paises xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="pais.xsd">
+     <pais nome="Portugal">
+          <capital>Lisboa</capital>
+          <continente>Europa</continente>
+          <linguas>
+               <lingua>Português</lingua>
+               <lingua>Mirandese</lingua>
+          </linguas>
+          <area>92311</area>
+          <populacao>10315033</populacao>
+          <link>//upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Flag_of_Portugal_%28alternate%29.svg/250px-Flag_of_Portugal_%28alternate%29.svg.png</link>
+          <densidade>111.7</densidade>
+          <presidente>Marcelo Rebelo de Sousa</presidente>
+          <religioes>
+               <religiao>Cristianismo</religiao>
+               <religiao>Protestantismo</religiao>
+          </religioes>
+          <cidadesimportantes>
+               <cidade>Lisboa (Capital)</cidade>
+               <cidade>Sintra</cidade>
+               <cidade>Vila Nova de Gaia</cidade>
+               <cidade>Porto</cidade>
+               <cidade>Cascais</cidade>
+          </cidadesimportantes>
+          <paisesfronteira>
+               <paisv>Espanha</paisv>
+          </paisesfronteira>
+          <casoscovid>822314</casoscovid>
+     </pais>
+     <pais nome="Alemanha">
+          <capital>Berlim</capital>
+          <continente>Europa</continente>
+          <linguas>
+               <lingua>Língua alemã</lingua>
+          </linguas>
+          <area>357036</area>
+          <populacao>83026355</populacao>
+          <link>//upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/250px-Flag_of_Germany.svg.png</link>
+          <densidade>231.1</densidade>
+          <presidente>Frank-Walter Steinmeier</presidente>
+          <religioes>
+               <religiao>Protestantismo</religiao>
+               <religiao>Cristianismo</religiao>
+          </religioes>
+          <cidadesimportantes>
+               <cidade>Berlim (Capital)</cidade>
+               <cidade>Hamburgo</cidade>
+               <cidade>Munique</cidade>
+               <cidade>Colônia</cidade>
+               <cidade>Frankfurt am Main</cidade>
+          </cidadesimportantes>
+          <paisesfronteira>
+               <paisv>Áustria</paisv>
+               <paisv>República Checa</paisv>
+               <paisv>Holanda</paisv>
+               <paisv>Polónia</paisv>
+               <paisv>França</paisv>
+               <paisv>Suíça</paisv>
+               <paisv>Bélgica</paisv>
+               <paisv>Luxemburgo</paisv>
+               <paisv>Dinamarca</paisv>
+          </paisesfronteira>
+          <casoscovid>2866323</casoscovid>
+     </pais>
+     <pais nome="Holanda">
+          <capital>Amesterdão</capital>
+          <continente>Europa</continente>
+          <linguas>
+               <lingua>Língua neerlandesa</lingua>
+          </linguas>
+          <area>41527</area>
+          <populacao>17574350</populacao>
+          <link>//upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/20px-Flag_of_Europe.svg.png</link>
+          <densidade>409.8</densidade>
+          <presidente>Dick Schoof</presidente>
+          <religioes>
+               <religiao>Cristianismo</religiao>
+               <religiao>Protestantismo</religiao>
+               <religiao>Islão</religiao>
+          </religioes>
+          <cidadesimportantes>
+               <cidade>Amsterdão (Capital)</cidade>
+               <cidade>Roterdão</cidade>
+               <cidade>Haia</cidade>
+               <cidade>Utrecht</cidade>
+               <cidade>Eindhoven</cidade>
+          </cidadesimportantes>
+          <paisesfronteira>
+               <paisv>Alemanha</paisv>
+               <paisv>Bélgica</paisv>
+               <paisv>França</paisv>
+          </paisesfronteira>
+          <casoscovid>1301127</casoscovid>
+     </pais>
+     <pais nome="Espanha">
+          <capital>Madrid</capital>
+          <continente>Europa</continente>
+          <linguas>
+               <lingua>Espanhol</lingua>
+          </linguas>
+          <area>505785</area>
+          <populacao>46949897</populacao>
+          <link>//upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/250px-Flag_of_Spain.svg.png</link>
+          <densidade>92.05</densidade>
+          <presidente>Filipe VI</presidente>
+          <religioes>
+               <religiao>Cristianismo</religiao>
+          </religioes>
+          <cidadesimportantes>
+               <cidade>Madrid (Capital)</cidade>
+               <cidade>Barcelona</cidade>
+               <cidade>Valência</cidade>
+               <cidade>Sevilha</cidade>
+               <cidade>Saragoça</cidade>
+          </cidadesimportantes>
+          <paisesfronteira>
+               <paisv>Portugal</paisv>
+               <paisv>França</paisv>
+               <paisv>Andorra</paisv>
+               <paisv>Marrocos</paisv>
+               <paisv>Reino Unido</paisv>
+          </paisesfronteira>
+          <casoscovid>3291394</casoscovid>
+     </pais>
+     <pais nome="Japão">
+          <capital>Tóquio</capital>
+          <continente>Ásia</continente>
+          <linguas>
+               <lingua>Japonês</lingua>
+          </linguas>
+          <area>377905</area>
+          <populacao>125562500</populacao>
+          <link>//upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/250px-Flag_of_Japan.svg.png</link>
+          <densidade>335.9</densidade>
+          <presidente>Shigeru Ishiba</presidente>
+          <religioes>
+               <religiao>Budismo</religiao>
+               <religiao>Cristianismo</religiao>
+          </religioes>
+          <cidadesimportantes>
+               <cidade>Tóquio (Capital)</cidade>
+               <cidade>Yokohama</cidade>
+               <cidade>Osaka</cidade>
+               <cidade>Nagoia</cidade>
+               <cidade>Fukuoka</cidade>
+          </cidadesimportantes>
+          <paisesfronteira />
+          <casoscovid>477239</casoscovid>
+     </pais>
+</paises>

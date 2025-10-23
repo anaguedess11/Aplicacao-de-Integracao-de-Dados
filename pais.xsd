@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="paises">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="pais" maxOccurs="unbounded" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="capital" type="xs:string"/>
+              <xs:element name="continente" type="xs:string"/>
+              <xs:element name="linguas">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="lingua" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="area" type="xs:string"/>
+              <xs:element name="populacao" type="xs:string"/>
+              <xs:element name="link" type="xs:string"/>
+              <xs:element name="densidade" type="xs:string"/>
+              <xs:element name="presidente" type="xs:string"/>
+              <xs:element name="religioes">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="religiao" type="xs:string" minOccurs="1" maxOccurs="unbounded"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="cidadesimportantes">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="cidade" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="paisesfronteira">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="paisv" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="casoscovid" type="xs:string"/>
+            </xs:sequence>
+            <xs:attribute name="nome" type="xs:string" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
